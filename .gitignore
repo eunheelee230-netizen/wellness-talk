@@ -1,0 +1,27 @@
+# 비밀 값 (환경 변수) — 절대 커밋 금지
+.env
+
+# 의존성 폴더 — 용량이 크고 npm install로 재생성 가능
+node_modules/
+
+# Next.js 빌드 결과물 — 실행할 때마다 자동 생성됨
+.next/
+out/
+build/
+
+# 배포 도구(Vercel) 설정 캐시
+.vercel
+
+# TypeScript 자동 생성 파일
+*.tsbuildinfo
+
+# 임시 보관함 — 삭제 예정 파일 (커밋 불필요)
+trash-can/
+
+# 내부 작업 문서·도구 상태 — 공개 저장소에 올리지 않는다
+# (보안 점검 보고서·AI 작업 규칙·자동화 상태 등 내부용)
+.bkit/
+.claude/
+docs/
+CHECK.md
+CLAUDE.md

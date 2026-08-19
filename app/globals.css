@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* 웰니스 톡 공통 색상 — DESIGN.md "공통 디자인 기준" */
+:root {
+  --background: #fdf8ef; /* 밝은 크림 배경 */
+  --foreground: #5d4037; /* 브라운 글자 (따뜻함·안정감) */
+  --accent: #8bc34a; /* 연두 포인트 (건강·새싹) */
+  --danger: #e64a19; /* 응급 안내 전용 — 다른 용도로 쓰지 않음 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-danger: var(--danger);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  /* 중장년이 돋보기 없이 읽을 수 있게 기본 글자를 18px 이상으로 */
+  font-size: 18px;
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+}
+
+/* 모든 화면이 공유하는 큰 버튼 스타일 — 최소 높이 56px */
+.btn-big {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  border-radius: 16px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
